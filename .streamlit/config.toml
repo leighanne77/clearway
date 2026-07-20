@@ -1,0 +1,9 @@
+# Dark theme + a neutral, welcoming primary color (calm blue — not red/green). Used for the
+# in-card action buttons and the final download.
+[theme]
+base = "dark"
+primaryColor = "#4c8bf5"
+
+# Minimal toolbar for reviewers — hides developer extras like "Record a screencast" / Deploy.
+[client]
+toolbarMode = "minimal"

@@ -1,0 +1,155 @@
+{
+  "color_vision:02024131:Camo": {
+    "confidence": 0.7,
+    "rationale": "camouflage print reads olive/green tones with black accents",
+    "value": [
+      "Green",
+      "Olive",
+      "Multi",
+      "Black"
+    ]
+  },
+  "color_vision:02032394:Cream": {
+    "confidence": 0.75,
+    "rationale": "off-white corduroy reads cream/ivory under studio light",
+    "value": [
+      "Ivory",
+      "Cream",
+      "White",
+      "Natural",
+      "Beige"
+    ]
+  },
+  "describe:02024131": {
+    "confidence": 0.88,
+    "input_digest": "9f3848fd80deefa8",
+    "rationale": "usable source prose; features explicit",
+    "value": "Make a statement with the Camo Bomber Jacket from En Es. This classic bomber silhouette features a full-length front zip, dual side pockets, and elastic trim at the neckline, cuffs, and hem for a secure, comfortable fit. Premium construction and an all-over camo print give this jacket a rugged, versatile edge that layers easily over everyday outfits, from casual weekends to nights out."
+  },
+  "describe:02025214": {
+    "confidence": 0.92,
+    "input_digest": "9861f0ddcea0f9b3",
+    "rationale": "clean source prose; single colorway; straightforward rewrite",
+    "value": "Elevate any outfit with the Noir Mesh Jacket from Carre. This classic varsity silhouette features a striking mesh overlay, a full front zip closure, and dual side pockets for everyday convenience. An elastic ribbed neckline, cuffs, and hem lock in a comfortable fit, while signature Carre branding adds a clean, iconic finish. Lightweight yet durable, this versatile black jacket layers easily over any look, season after season."
+  },
+  "describe:02032394": {
+    "confidence": 0.55,
+    "input_digest": "31c2ce8458a96a41",
+    "rationale": "source copy is a bullet list + brand boilerplate; no usable prose to ground a rewrite \u2014 needs human review",
+    "value": "Layer up with the Duke Corduroy Shacket from XXIII. Thick corduroy construction gives this shirt-jacket hybrid a sturdy, textured feel, while twin chest pockets add practical storage. A front button placket and button cuffs keep the fit adjustable, and the clean silhouette wears well open or closed. An easy midweight layer for transitional weather that pairs with almost anything in your rotation."
+  },
+  "describe:02036907": {
+    "confidence": 0.9,
+    "input_digest": "e0a00eda3d0b1e5c",
+    "rationale": "clean source prose; single distinctive feature",
+    "value": "The Makani Jacket from XXIII takes the staples of a classic denim jacket and adds stylized wave stitching across the front for a signature finish. Dual chest pockets and dual front pockets keep essentials close, while a full button-up front and contrast stitching complete the timeless silhouette. Durable denim construction means this jacket only gets better with wear, making it a dependable everyday layer."
+  },
+  "describe:02037582": {
+    "confidence": 0.9,
+    "input_digest": "0ff230ba5d0de125",
+    "rationale": "rich source prose; reversible feature is load-bearing",
+    "value": "The Glasnost Bomber Jacket from The Anti Order elevates a classic black bomber with rugged cargo sleeve pockets, woven straps, and subtle raised rubber badges. Fully reversible, it hides a neutral second shell with contrasting straps and matte black hardware, so one jacket covers two looks. A regular fit, ribbed collar, cuffs, and hem, plus dual zip pulls and thumb holes, round out a piece built to move from day to night."
+  },
+  "describe:02052945": {
+    "confidence": 0.9,
+    "input_digest": "ec7935781e4eda23",
+    "rationale": "worked-example style; clean source prose",
+    "value": "Step out in the Outlaw Jersey from Carre. Printed graphics and a woven brand label give this jersey an elevated look, while breathable mesh construction moves with you and contrast panels deliver a classic sporting feel. An all-over print, contrast v-neck, dropped shoulders, and twin-needle stitching complete the design. Cut in a regular fit, this versatile piece layers cleanly over your everyday rotation."
+  },
+  "describe:02053209": {
+    "confidence": 0.9,
+    "input_digest": "f768bc0197b7ef0c",
+    "rationale": "clean source prose; fit and features explicit",
+    "value": "Stay warm in the Corduroy Flight Jacket from XXIII. Cut in a regular fit with a slightly cropped silhouette, it features soft corduroy construction, a full-length front zip, dual side pockets, and a cozy funnel neck. Dropped shoulders keep the profile relaxed, making this brown jacket an easy layer for cooler days. Pair it with your favorite denim for a clean, classic look that works season after season."
+  },
+  "image_one:02024131:Camo": {
+    "confidence": 0.9,
+    "input_digest": "233e8b6efd1771b1",
+    "rationale": "feed main image is a clean, front-facing product shot; no disqualified frames in this set",
+    "value": {
+      "drop": [],
+      "lead": "https://images.culturekings.com.au/product-images-original/4454569185184_womens_00010.jpg"
+    }
+  },
+  "image_one:02025214:Black": {
+    "confidence": 0.9,
+    "input_digest": "3178174a3b8f76e3",
+    "rationale": "feed main image is a clean, front-facing product shot; no disqualified frames in this set",
+    "value": {
+      "drop": [],
+      "lead": "https://images.culturekings.com.au/product-images-original/02025214-YB001_mens_0020.jpg"
+    }
+  },
+  "image_one:02032394:Black": {
+    "confidence": 0.9,
+    "input_digest": "03421271e2ef4196",
+    "rationale": "feed main image is a clean, front-facing product shot; no disqualified frames in this set",
+    "value": {
+      "drop": [],
+      "lead": "https://images.culturekings.com.au/product-images-original/02032394-YB001_mens_0001.jpg"
+    }
+  },
+  "image_one:02032394:Cream": {
+    "confidence": 0.9,
+    "input_digest": "24d984b34fb931b3",
+    "rationale": "feed main image is a clean, front-facing product shot; no disqualified frames in this set",
+    "value": {
+      "drop": [],
+      "lead": "https://images.culturekings.com.au/product-images-original/02032394-YC600_womens_05.jpg"
+    }
+  },
+  "image_one:02036907:Black": {
+    "confidence": 0.9,
+    "input_digest": "aef0a1f7e70d6bfc",
+    "rationale": "feed main image is a clean, front-facing product shot; no disqualified frames in this set",
+    "value": {
+      "drop": [],
+      "lead": "https://images.culturekings.com.au/product-images-original/02036907-YB001_womens_0010.jpg"
+    }
+  },
+  "image_one:02036907:Blue": {
+    "confidence": 0.9,
+    "input_digest": "6eceb95d6e870eb5",
+    "rationale": "feed main image is a clean, front-facing product shot; no disqualified frames in this set",
+    "value": {
+      "drop": [],
+      "lead": "https://images.culturekings.com.au/product-images-original/02036907-YX001_womens_0010.jpg"
+    }
+  },
+  "image_one:02037582:Black/Bone": {
+    "confidence": 0.9,
+    "input_digest": "075f86b31dc8b31d",
+    "rationale": "feed main image is a clean, front-facing product shot; no disqualified frames in this set",
+    "value": {
+      "drop": [],
+      "lead": "https://images.culturekings.com.au/product-images-original/02037582-YB404_womens_00010.jpg"
+    }
+  },
+  "image_one:02045297:Black": {
+    "confidence": 0.9,
+    "input_digest": "edf5d62deb0a1538",
+    "rationale": "feed main image is a clean, front-facing product shot; no disqualified frames in this set",
+    "value": {
+      "drop": [],
+      "lead": "https://images.culturekings.com.au/product-images-original/02045297-YB001_mens_00010.jpg"
+    }
+  },
+  "image_one:02052945:Black Real Tree": {
+    "confidence": 0.9,
+    "input_digest": "855e22266746fa5a",
+    "rationale": "feed main image is a clean, front-facing product shot; no disqualified frames in this set",
+    "value": {
+      "drop": [],
+      "lead": "https://images.culturekings.com.au/product-images-original/02052945-YE287_mens_00010.jpg"
+    }
+  },
+  "image_one:02053209:Brown": {
+    "confidence": 0.9,
+    "input_digest": "36210c2fa5a68a26",
+    "rationale": "feed main image is a clean, front-facing product shot; no disqualified frames in this set",
+    "value": {
+      "drop": [],
+      "lead": "https://images.culturekings.com.au/product-images-original/02053209-YX300_womens_0010.jpg"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+# 7-entry size canon (R6). Family pinned to the joined-word NRF family per the worked
+# example — both "S" and "Small" are legal NRF values; this canon is what pins the family.
+XS: XSmall
+S: Small
+M: Medium
+L: Large
+XL: XLarge
+2XL: XXLarge
+3XL: XXXLarge

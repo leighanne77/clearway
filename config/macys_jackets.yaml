@@ -1,0 +1,74 @@
+# Business rules the pack does NOT declare (Config/Code seam, §5).
+# description_word_range is R1's one deliberate exception: business-set knob, config is authority.
+category_key: mens_jackets
+description_word_range: [55, 100]
+confidence_threshold: 0.8
+fit_default: Regular fit
+
+defaults:              # worked-example "same on almost every row" guidance; compliance sign-off applies (R11)
+  macys_warranty: "N"
+  macys_legal_warnings: "None"
+  country_of_origin: Imported
+  tax_code_men: General Clothing
+  care_instruction: Machine washable
+
+size_chart_images:     # Field Guide: "Look up by brand and category"
+  default: https://assets.acenda.io/assets/culturekings%2F2a42cb9473b4a1987ea34cb30e62ee8e5687a83a.jpg
+
+material_keywords:     # deterministic keyword lookup by design (§5); first hit wins
+  - {keyword: corduroy, material: Cotton}
+  - {keyword: cord construction, material: Cotton}
+  - {keyword: denim, material: Cotton}
+  - {keyword: leather, material: Leather}
+  - {keyword: suede, material: Suede}
+  - {keyword: wool, material: Wool}
+  - {keyword: fleece, material: Cotton/Polyester}
+  - {keyword: mesh, material: Polyester}
+  - {keyword: jersey, material: Polyester}
+  - {keyword: polyester, material: Polyester}
+  - {keyword: nylon, material: Nylon}
+  - {keyword: canvas, material: Cotton}
+material_candidates: [Polyester, Cotton, Nylon, Cotton/Polyester, Leather, Wool]
+
+description_forbidden_phrases:   # streetwear/own-site copy that must NOT reach a third-party listing;
+  - "cop yours"                  # the model strips these, the deterministic filter VERIFIES (never trusts the model)
+  - "must-cop"
+  - "must cop"
+  - "culture kings"
+  - "while stocks last"
+  - "secure yours"
+  - "grab yours"
+  - "head in-store"
+  - "shop the full"
+  - "in-store or online"
+
+length_candidates_inches: [27, 28, 29]   # men's-M jacket body length ≈ 27–29"; 28 = unknown
+length_default: "28"                     # size-chart-derived men's-jacket category norm — the confirm-once default
+length_hints:              # style-name/copy keyword -> suggested length; ordered first, human still confirms
+  bomber: "27"
+  flight: "27"
+  varsity: "27"
+  shacket: "27"
+  jersey: "27"
+  peacoat: "29"
+  overcoat: "29"
+  trench: "29"
+  parka: "29"
+  longline: "29"
+  coat: "29"
+size_length_offsets:       # inches vs men's Medium (~1.5"/size grade; XL≈+3). Approximate starting
+  XSmall: -3               # values — the authoritative source is the brand size chart (size_chart_image).
+  Small: -1.5
+  Medium: 0
+  Large: 1.5
+  XLarge: 3
+  XXLarge: 4.5
+  XXXLarge: 6
+dims_default_display: "L 14 x W 22 x H 0.5 in / 0.6 lb (mens_jackets category default)"
+dims_default:              # the 4 package-dim values the operator confirms as one batch decision (R12)
+  fields.package_length.value: "14"
+  fields.package_width.value: "22"
+  fields.package_height.value: "0.5"
+  fields.package_weight.value: "0.6"
+
+ip_watchlist: [NBA, NFL, MLB, NHL, Disney, Marvel, Looney Tunes, Warner, Nintendo, Pokemon, Formula 1]

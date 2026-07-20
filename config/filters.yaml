@@ -1,0 +1,6 @@
+# Set-aside rules (R3): config-driven, 3 rules. Field Guide "Source data fields" notes
+# are the doctrine; only licensor fires on the sample batch.
+rules:
+  - {field: licensor, type: populated, reason: ERR_IP_RESTRICTED}
+  - {field: defaultGender, type: not_equals, value: mens, reason: ERR_WRONG_AUDIENCE}
+  - {field: subcategory, type: not_in, values: [Jacket, Jackets, jacket, jackets], reason: ERR_WRONG_CATEGORY}

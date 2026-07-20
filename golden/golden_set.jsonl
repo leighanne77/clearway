@@ -1,0 +1,25 @@
+{"kind": "meta", "pack_hash": "75f2f968c213a65685b594291caffab77d0e77fd038295d8e3fc6c18a3f69cf1", "allowed_counts": {"Group": 3, "Warranty": 2, "Legal Warnings": 16, "Country of Origin": 7, "Tax Code (Men)": 8, "Care Instructions": 10, "Type of Fit": 3, "Neckline / Collar / Closure": 3, "NRF Size Code": 4913, "NRF Color Code": 1000}}
+{"id": "size-S", "tier": "worked_example", "kind": "size_map", "input": "S", "expected": "Small"}
+{"id": "size-M", "tier": "worked_example", "kind": "size_map", "input": "M", "expected": "Medium"}
+{"id": "size-L", "tier": "worked_example", "kind": "size_map", "input": "L", "expected": "Large"}
+{"id": "size-XS", "tier": "batch", "kind": "size_map", "input": "XS", "expected": "XSmall"}
+{"id": "size-XL", "tier": "batch", "kind": "size_map", "input": "XL", "expected": "XLarge"}
+{"id": "size-2XL", "tier": "batch", "kind": "size_map", "input": "2XL", "expected": "XXLarge"}
+{"id": "size-3XL", "tier": "batch", "kind": "size_map", "input": "3XL", "expected": "XXXLarge"}
+{"id": "color-black-realtree", "tier": "worked_example", "kind": "color_map", "input": ["Black", "Black Real Tree"], "expected": "Black"}
+{"id": "color-black-bone", "tier": "batch", "kind": "color_map", "input": ["Black", "Black/Bone"], "expected": "Black"}
+{"id": "color-blue", "tier": "batch", "kind": "color_map", "input": ["Blue", "Blue"], "expected": "Blue"}
+{"id": "color-brown", "tier": "batch", "kind": "color_map", "input": ["Brown", "Brown"], "expected": "Brown"}
+{"id": "material-mesh", "tier": "worked_example", "kind": "material", "input": "mesh construction moves with you", "expected": "Polyester"}
+{"id": "material-corduroy", "tier": "batch", "kind": "material", "input": "soft corduroy construction", "expected": "Cotton"}
+{"id": "material-denim", "tier": "batch", "kind": "material", "input": "classic denim jacket", "expected": "Cotton"}
+{"id": "fit-regular", "tier": "worked_example", "kind": "fit", "input": "Contrast panels - Regular fit - Colour: Black", "expected": "Regular fit"}
+{"id": "fit-none", "tier": "batch", "kind": "fit", "input": "a classic bomber fit with premium construction", "expected": ""}
+{"id": "default-warranty", "tier": "worked_example", "kind": "default_field", "input": "macys_warranty", "vocab_group": "Warranty", "expected": "N"}
+{"id": "default-legal", "tier": "worked_example", "kind": "default_field", "input": "macys_legal_warnings", "vocab_group": "Legal Warnings", "expected": "None"}
+{"id": "default-coo", "tier": "worked_example", "kind": "default_field", "input": "country_of_origin", "vocab_group": "Country of Origin", "expected": "Imported"}
+{"id": "default-tax", "tier": "worked_example", "kind": "default_field", "input": "tax_code_men", "vocab_group": "Tax Code (Men)", "expected": "General Clothing"}
+{"id": "default-care", "tier": "worked_example", "kind": "default_field", "input": "care_instruction", "vocab_group": "Care Instructions", "expected": "Machine washable"}
+{"id": "price-msrp", "tier": "worked_example", "kind": "price_policy", "input": "48", "expected": "48"}
+{"id": "parent-name", "tier": "worked_example", "kind": "parent_name", "input": "Carr\u00e9 Mens Outlaw Jersey - Black Real Tree L", "expected": "Carre Mens Outlaw Jersey"}
+{"id": "describe-worked", "tier": "worked_example", "kind": "describe_range", "input": "02052945", "expected": true}

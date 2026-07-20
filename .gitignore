@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+out/
+runs/
+.DS_Store
+
+# Author-facing docs / prep scaffolding — not part of the shipped repo
+PRD.md
+BUILD_PLAN.md
+business_prd.md
+EDGE_CASES.md
+VOCABULARY_MAPPING.md
+key_terms.md
+Part_B_Write_up.md
+Originals/

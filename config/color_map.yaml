@@ -1,0 +1,4 @@
+# Seed feed-color -> NRF translations (generalizing layer lives in memory/mappings.csv).
+# Deliberately empty: direct NRF membership + witness corroboration cover the seeds;
+# unmapped colors are TAUGHT (Camo, Cream), never hardcoded here by an agent pass.
+{}
