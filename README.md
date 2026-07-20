@@ -5,11 +5,13 @@ template, with only the genuinely-uncertain cells routed to a human, and **zero 
 values**. Built for Culture Kings → Macy's Men's Jackets; the pack is the input, so the next
 category/marketplace/brand is new files + a config file, no code change.
 
+**Live app:** https://h8jsylyxhwwdmmwjfg3lzl.streamlit.app/ — click **Load sample batch** to watch the full backbone run (no API, no spend).
+
 ## Quickstart
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python -m pytest tests/ -q      # 4 suites green: 14 golden + 9 frontier + 7 compliance + round-trip
+python -m pytest tests/ -q      # 4 suites green: 15 golden + 9 frontier + 7 compliance + round-trip
 python -m pipeline.run          # process the sample batch, print invariants, write out/*.xlsx
 python -m golden.score          # golden-set score (bar 0.95) + pack-drift report
 streamlit run app.py            # the web app: file in → completed 3-tab template out
