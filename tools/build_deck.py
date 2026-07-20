@@ -8,6 +8,8 @@ from pptx.enum.shapes import MSO_SHAPE
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 OUT = os.path.join(ROOT, "Part_B_Deck.pptx")
+LIVE_URL = "https://h8jsylyxhwwdmmwjfg3lzl.streamlit.app/"
+REPO_URL = "https://github.com/leighanne77/clearway"
 
 BG = RGBColor(0x0E, 0x11, 0x16); SURF = RGBColor(0x18, 0x1E, 0x27); INK = RGBColor(0xE9, 0xED, 0xF3)
 MUT = RGBColor(0x9A, 0xA6, 0xB6); ACC = RGBColor(0x4C, 0x8B, 0xF5); WARM = RGBColor(0xFF, 0x87, 0x4C)
@@ -162,6 +164,16 @@ x += bw + gap + 0.2
 flowbox(s, x, fy, bw, bh, "VALID TEMPLATE", "→ Acenda = done", "good")
 text(s, MX, 5.85, 11, 0.4, [{"text": "Part B  ·  architecture · the AI calls · scaling · evals · governance · ROI",
      "size": 11, "color": MUT, "tracking": 0.8}])
+# author byline + live link (bottom band)
+text(s, MX, 6.5, 7.4, 0.9, [
+    {"text": "Leigh Anne Miller", "size": 14, "color": INK, "bold": True, "space_after": 2},
+    {"text": "Forward Deployed Engineer   ·   leighmillerengineering@gmail.com   ·   github.com/leighanne77",
+     "size": 10, "color": MUT, "spacing": 1.1}])
+_lk = text(s, 8.5, 6.5, 3.92, 0.9, [
+    {"text": "▶  Live app", "size": 12.5, "color": ACC, "bold": True, "align": PP_ALIGN.RIGHT, "space_after": 2},
+    {"text": "h8jsylyxhwwdmmwjfg3lzl.streamlit.app", "size": 10, "color": ACC, "align": PP_ALIGN.RIGHT}])
+_lk.text_frame.paragraphs[0].runs[0].hyperlink.address = LIVE_URL
+_lk.text_frame.paragraphs[1].runs[0].hyperlink.address = LIVE_URL
 
 # ============ 2 · bottleneck ============
 s = slide(); snum(s, "02 · THE PROBLEM")
@@ -433,8 +445,14 @@ card(s, MX + cw + cg, cy, cw, 1.7, "Documented repo", "Re-runnable next week on 
      "tests green → run. Zero proprietary dependencies.")
 card(s, MX + 2 * (cw + cg), cy, cw, 1.7, "With more time", "Live Cortex wiring, the OCR size-chart table, a "
      "bounce-back triage agent — each proposed, gated, never on the data path unreviewed.")
-text(s, MX, 5.75, 11, 0.4, [{"text": "Clearway  ·  built with Claude Code  ·  deterministic where it "
-     "counts, human where it matters.", "size": 11, "color": MUT, "tracking": 0.6}])
+_lk2 = text(s, MX, 5.6, 11.5, 0.5, [{"text": "See it live   →   https://h8jsylyxhwwdmmwjfg3lzl.streamlit.app/",
+     "size": 15, "color": ACC, "bold": True, "spacing": 1.0}])
+_lk2.text_frame.paragraphs[0].runs[0].hyperlink.address = LIVE_URL
+text(s, MX, 6.32, 11.6, 0.9, [
+    {"text": "Leigh Anne Miller   ·   Forward Deployed Engineer", "size": 12.5, "color": INK, "bold": True,
+     "space_after": 2},
+    {"text": "leighmillerengineering@gmail.com   ·   linkedin.com/in/leighannemillerengineering   ·   "
+     "github.com/leighanne77/clearway   ·   built with Claude Code", "size": 9.5, "color": MUT, "spacing": 1.12}])
 
 prs.save(OUT)
 print("wrote", OUT, "·", len(prs.slides.__iter__.__self__._sldIdLst), "slides")
